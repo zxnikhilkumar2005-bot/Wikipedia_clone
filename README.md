@@ -43,7 +43,7 @@ This project includes:
 1. Clone the repository
 
 ```
-git clone https://github.com/your-username/wikipedia-clone.git
+git clone  https://zxnikhilkumar2005-bot.github.io/Wikipedia_clone/
 ```
 
 2. Open the project folder
